@@ -28,24 +28,4 @@ Implement path-based routing for different content:
 Create rules to direct traffic based on paths (e.g., /movies/*, /shows/*).
 Ensure each rule forwards traffic to the corresponding target group.
 
-                  +---------+
-                  |  ALB    |
-                  |         |
-                  +----+----+
-                       |
-          +------------+------------+
-          |                         |
-    +-----v-----+             +-----v-----+
-    | Target    |             | Target    |
-    | Group:    |             | Group:    |
-    | Homepage  |             | Movies    |
-    |           |             |           |
-    +-----+-----+             +-----+-----+
-          |                         |
-          |                         |
-    +-----v-----+             +-----v-----+
-    | Target    |             | Target    |
-    | Group:    |             | Group:    |
-    | Shows     |             | ...       |
-    |           |             |           |
-    +-----------+             +-----------+
+                 
