@@ -17,7 +17,7 @@
 3. Increase efficiency of software 
 
                                                          ** GITHUB CI/CD**
-Unit testing ----> Code Coverage ----> Docker ----> K8S Dev deploy  ----> Integration ----> Manual approval ----> K8S Pro- Deploy -----> Integration test
+Unit testing ----> Code Coverage ----> Docker ----> K8S Dev deploy  ----> Integration ----> Manual approval ----> K8S Pro-Deploy ----->Integration test
    
 
 
