@@ -20,7 +20,7 @@ In this step, we can  configure AWS CodeBuild to build an  application. CodeBuil
 >>In the AWS Management Console, navigate to the AWS CodeBuild service.
 >>Click on the "Create build project" button.
 >>Provide a name for your build project.
->>For the source provider, choose "AWS CodePipeline."
+>>For the source provider, choose "AWS Codecommit."
 >>Select the pipeline you created in the previous step.
 >>Configure the build environment, such as the operating system, runtime, and compute resources required for your Python application.
 >>Specify the build commands, such as installing dependencies and running tests. Customize this based on your application's requirements.
